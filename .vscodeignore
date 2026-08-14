@@ -1,0 +1,4 @@
+.vscodeignore
+*.vsix
+publisher-logo-*.png
+readme-preview.html

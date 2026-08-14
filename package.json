@@ -1,0 +1,22 @@
+{
+  "name": "sepia-for-vscode",
+  "displayName": "Sepia for VS Code",
+  "description": "Warm beige, eye-friendly light theme with vivid gruvbox-based syntax colors. A VS Code port of Adam Wojszczyk's Sepia theme for JetBrains IDEs.",
+  "version": "0.1.0",
+  "publisher": "hedinhong007",
+  "license": "MIT",
+  "icon": "logo.png",
+  "repository": { "type": "git", "url": "https://github.com/Weevil-Breeder/sepia-for-vscode" },
+  "engines": { "vscode": "^1.70.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "sepia", "light", "beige", "gruvbox", "eye-friendly", "pycharm"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Sepia (PyCharm)",
+        "uiTheme": "vs",
+        "path": "./themes/sepia-pycharm-color-theme.json"
+      }
+    ]
+  }
+}
